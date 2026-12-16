@@ -14,6 +14,6 @@ How to solve that problem and if there is no solution, what may be a workaround?
 
 ## Solution (my phrasing)
 
-The image was not properly encoded and the screenshotting it didn't change the encoding.
+The image was not properly encoded and the screenshotting it didn't change the encoding. The fix was:
 
-Opening the image with MS Paint, then saving it as a JPEG (Save as), changed the encoding and then the upload happened correctly.
+Opening the image with MS Paint > saving it as a JPEG (Save as)
