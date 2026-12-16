@@ -32,3 +32,6 @@ In LibreWolf:
 4. Switch to the **Permissions** tab at the top of the Page Info window.
 5. Scroll down to "Extract Canvas Data", uncheck Use Default, and select **Always Ask**.
 6. Close the window and refresh the page.
+
+If all of this doesn't help, consider to switch a web browser for this specific task; prefer a native browser for the task so for example if you are querying Google Gemini, consider using Google Chrome.<br>
+When querying AI chatbots in general, it may be better to that from Mozilla Firefox or alternative instead from LibreWolf.
