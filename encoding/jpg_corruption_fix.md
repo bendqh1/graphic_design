@@ -12,8 +12,10 @@ This is unlikely to be any kind of corruption from either uploading to Google Ke
 
 How to solve that problem and if there is no solution, what may be a workaround? Very short answer.
 
-## Solution (my phrasing)
+## Conclusion (my phrasing)
 
 The image was not properly encoded and the screenshotting it didn't change the encoding. The fix was:
 
-Opening the image with MS Paint > saving it as a JPEG (Save as)
+## Solution (my phrasing)
+
+Open the image with MS Paint > save it as JPEG (Save as).
