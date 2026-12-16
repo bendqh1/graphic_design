@@ -24,7 +24,7 @@ Open the image with MS Paint > save it as JPEG (Save as).
 
 This is probably caused by some web browser's **fingerprinting protection**  (or hardware acceleration), as **this striped distortion** happens when a web browser scrambles HTML5 canvas data during image uploads.
 
-In LibreWolf:
+#### In LibreWolf:
 
 1. Click the **URL address verification** tool icon on the far left of the URL bar.
 2. Click on the padlock.
